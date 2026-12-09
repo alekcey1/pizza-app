@@ -4,15 +4,21 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "9e41839704275b2a88666c07a176a557",
+    "content-hash": "253cc910ce6ab05a2890cba1418fda16",
     "packages": [
         {
             "name": "alx/pizza-store-lib",
             "version": "dev-main",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/alekcey1/pizza-store-lib.git",
+                "reference": "c116e28873431fafd33a804b40e767b783302bbd"
+            },
             "dist": {
-                "type": "path",
-                "url": "../pizza-store-lib",
-                "reference": "ae4ef95b6ac14d1b264605b8eca461fec23b25e0"
+                "type": "zip",
+                "url": "https://api.github.com/repos/alekcey1/pizza-store-lib/zipball/c116e28873431fafd33a804b40e767b783302bbd",
+                "reference": "c116e28873431fafd33a804b40e767b783302bbd",
+                "shasum": ""
             },
             "require": {
                 "php": "^8.0"
@@ -21,6 +27,7 @@
                 "phpstan/phpstan": "^2.4",
                 "squizlabs/php_codesniffer": "^4.0"
             },
+            "default-branch": true,
             "type": "library",
             "autoload": {
                 "psr-4": {
@@ -39,9 +46,11 @@
                 ]
             },
             "description": "Pizza",
-            "transport-options": {
-                "relative": true
-            }
+            "support": {
+                "source": "https://github.com/alekcey1/pizza-store-lib/tree/main",
+                "issues": "https://github.com/alekcey1/pizza-store-lib/issues"
+            },
+            "time": "2026-12-09T15:42:52+00:00"
         }
     ],
     "packages-dev": [],

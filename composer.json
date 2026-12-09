@@ -4,11 +4,11 @@
     "type": "project",
     "repositories": [
         {
-            "type": "path",
-            "url": "../pizza-store-lib"
+            "type": "vcs",
+            "url": "https://github.com/alekcey1/pizza-store-lib.git"
         }
     ],
     "require": {
-        "alx/pizza-store-lib": "@dev"
+        "alx/pizza-store-lib": "dev-main"
     }
 }
