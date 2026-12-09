@@ -1,0 +1,14 @@
+{
+    "name": "alx/pizza-app",
+    "description": "Pizza app",
+    "type": "project",
+    "repositories": [
+        {
+            "type": "path",
+            "url": "../pizza-store-lib"
+        }
+    ],
+    "require": {
+        "alx/pizza-store-lib": "@dev"
+    }
+}

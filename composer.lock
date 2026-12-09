@@ -1,0 +1,58 @@
+{
+    "_readme": [
+        "This file locks the dependencies of your project to a known state",
+        "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
+        "This file is @generated automatically"
+    ],
+    "content-hash": "9e41839704275b2a88666c07a176a557",
+    "packages": [
+        {
+            "name": "alx/pizza-store-lib",
+            "version": "dev-main",
+            "dist": {
+                "type": "path",
+                "url": "../pizza-store-lib",
+                "reference": "ae4ef95b6ac14d1b264605b8eca461fec23b25e0"
+            },
+            "require": {
+                "php": "^8.0"
+            },
+            "require-dev": {
+                "phpstan/phpstan": "^2.4",
+                "squizlabs/php_codesniffer": "^4.0"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Alx\\PizzaStoreLib\\": "src/"
+                }
+            },
+            "scripts": {
+                "phpstan": [
+                    "phpstan analyse"
+                ],
+                "phpcs": [
+                    "phpcs --standard=phpcs.xml"
+                ],
+                "phpcbf": [
+                    "phpcbf --standard=phpcs.xml"
+                ]
+            },
+            "description": "Pizza",
+            "transport-options": {
+                "relative": true
+            }
+        }
+    ],
+    "packages-dev": [],
+    "aliases": [],
+    "minimum-stability": "stable",
+    "stability-flags": {
+        "alx/pizza-store-lib": 20
+    },
+    "prefer-stable": false,
+    "prefer-lowest": false,
+    "platform": {},
+    "platform-dev": {},
+    "plugin-api-version": "2.11.0"
+}
